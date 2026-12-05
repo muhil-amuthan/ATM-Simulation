@@ -1,5 +1,14 @@
 # 🏧 ATM Simulation System (Java)
 
+> **In one minute:** A beginner-friendly Java console application that demonstrates common ATM workflows: account creation, PIN-based login, deposits, withdrawals, balance checks and transaction receipts.
+>
+> **Who this is for:** Students learning Java, object-oriented programming and menu-driven console applications.
+>
+> **Quick start:** Run the Java program from a terminal and follow the numbered ATM menu.
+>
+> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
+
+
 A console-based **ATM Simulation** built in Java that mimics real-world ATM operations — account creation, secure login, cash withdrawal, deposits, balance inquiry, PIN management, and transaction receipts.
 
 ## 📌 Features
