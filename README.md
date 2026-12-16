@@ -1,5 +1,11 @@
 # 🏧 ATM Simulation System (Java)
 
+## 🔗 Project Links
+
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/ATM-Simulation)
+- **Live Demo:** Not publicly deployed; follow the local setup instructions below to run the project.
+
+
 > **In one minute:** A beginner-friendly Java console application that demonstrates common ATM workflows: account creation, PIN-based login, deposits, withdrawals, balance checks and transaction receipts.
 >
 > **Who this is for:** Students learning Java, object-oriented programming and menu-driven console applications.
