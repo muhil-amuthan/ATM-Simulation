@@ -3,7 +3,8 @@
 ## 🔗 Project Links
 
 - **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/ATM-Simulation)
-- **Live Demo:** Not publicly deployed; follow the local setup instructions below to run the project.
+- **Live Demo:** Not publicly deployed (Java console application). Follow the local setup instructions below to run it.
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
 
 
 > **In one minute:** A beginner-friendly Java console application that demonstrates common ATM workflows: account creation, PIN-based login, deposits, withdrawals, balance checks and transaction receipts.
