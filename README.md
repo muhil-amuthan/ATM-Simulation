@@ -1,105 +1,47 @@
-# 🏧 ATM Simulation System (Java)
+# ATM Simulation
 
-## 🔗 Project Links
+Create an account, sign in with a PIN and make transactions from a Java console. Each successful deposit or withdrawal prints a timestamped receipt with the remaining balance.
 
-- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/ATM-Simulation)
-- **Live Demo:** Not publicly deployed (Java console application). Follow the local setup instructions below to run it.
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+[Java source](ATMSimulation.java) · [Browser demo source](demo/index.html) · [Portfolio](https://muhil-dev.vercel.app/)
 
+## Run the console version
 
-> **In one minute:** A beginner-friendly Java console application that demonstrates common ATM workflows: account creation, PIN-based login, deposits, withdrawals, balance checks and transaction receipts.
->
-> **Who this is for:** Students learning Java, object-oriented programming and menu-driven console applications.
->
-> **Quick start:** Run the Java program from a terminal and follow the numbered ATM menu.
->
-> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
-
-
-A console-based **ATM Simulation** built in Java that mimics real-world ATM operations — account creation, secure login, cash withdrawal, deposits, balance inquiry, PIN management, and transaction receipts.
-
-## 📌 Features
-- **Create Account** — Register a new bank account with name, account number, PIN, and initial deposit.
-- **Secure Login** — Authenticate using account number and 4-digit PIN.
-- **Withdraw Cash** — Withdraw money with balance and daily withdrawal limit checks.
-- **Deposit Cash** — Add funds to your account instantly.
-- **Balance Inquiry** — Check your current available balance.
-- **Change PIN** — Update your PIN after verifying the old one.
-- **Transaction Receipt** — Auto-generated receipt with date, time, transaction type, amount, and remaining balance.
-- **Daily Withdrawal Limit** — Prevents withdrawals beyond a set daily limit, reset on card removal.
-
-## 🛠️ Tech Stack
-
-- **Language:** Java (JDK 8+)
-- **Core Concepts:** OOP (Classes & Objects), Collections (`ArrayList`), `Scanner` for I/O, `SimpleDateFormat` for timestamps
-
-## 📂 Project Structure
-
-```
-ATMSimulation/
-│
-├── ATMSimulation.java   # Main class with menu, login, and account management logic
-└── README.md
-```
-
-**Classes:**
-- `BankAccount` — Models a bank account (holder name, account number, PIN, balance, withdrawal limits) with methods for deposit, withdrawal, balance check, PIN change, and receipt printing.
-- `ATMSimulation` — Entry point with the main ATM home screen, account creation, login, and transaction menu.
-
-## 🚀 Getting Started
-
-### Prerequisites
-- [Java JDK 8 or above](https://www.oracle.com/java/technologies/downloads/) installed
-- A terminal / command prompt
-
-### Compile & Run
+Install a JDK (8 or later) and run these commands in a terminal.
 
 ```bash
-# Clone the repository
-git clone https://github.com/<your-username>/ATMSimulation.git
-cd ATMSimulation
-
-# Compile
-javac ATMSimulation.java
-
-# Run
+git clone https://github.com/muhil-amuthan/ATM-Simulation.git
+cd ATM-Simulation
+javac -encoding UTF-8 ATMSimulation.java
 java ATMSimulation
 ```
 
-## 💻 Sample Usage
+To try the separate JavaScript demo without a JDK, open `demo/index.html` in a browser after cloning. The demo uses a sample account and keeps its own state.
 
-```
-==== ATM Home Screen ====
-1. Create Account
-2. Insert Card (Login)
-3. Exit
-Select an option: 1
+## Try a transaction
 
-Enter Account Holder Name: Muhil
-Enter Account Number: 1234567890
-Set 4-digit PIN: 1234
-Enter Initial Deposit: ₹5000
-Account created successfully!
-```
+Use fictional details only. Enter numbers without a currency symbol.
 
-## 📈 Future Enhancements
+1. Choose **Create Account**. Enter a name, account number, four-digit PIN and an initial deposit of `5000`.
+2. Choose **Insert Card (Login)** and enter the same account number and PIN.
+3. Withdraw `1200`, then deposit `500`. **Balance Inquiry** should show ₹4,300.
+4. Try a withdrawal of `5000`. Check that the program rejects it and the balance stays at ₹4,300.
+5. Change the PIN, remove the card and sign in again with the new PIN.
 
-- [ ] Persist account data using file handling or a database (MySQL/SQLite)
-- [ ] Add password/PIN masking for input
-- [ ] Support for fund transfers between accounts
-- [ ] Mini statement / transaction history log
-- [ ] GUI version using JavaFX or Swing
+## How the simulation works
 
-## 🤝 Contributing
+`ATMSimulation` reads menu choices and keeps accounts in an `ArrayList`. `BankAccount` handles the balance, PIN changes, withdrawal checks and receipt output.
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](../../issues).
+- Closing the Java process clears the accounts. The console displays PIN input and reads it as an integer.
+- The withdrawal cap is ₹100,000. The counter starts at ₹100 for a new account and resets to zero when the card is removed. The program does not track calendar days.
+- The exercise uses `double` for amounts. A banking application would need exact decimal arithmetic, durable storage and secure authentication.
 
-## 📄 License
+## Further work
 
-This project is licensed under the [MIT License](LICENSE).
+Possible extensions include masked PIN entry, persistent accounts, transfers, transaction history and a Java desktop interface. [Issues and contributions](https://github.com/muhil-amuthan/ATM-Simulation/issues) are welcome.
 
-## 👤 Author
+## Author and license
 
-**Muhil Amuthan M**
-Electronics and Communication Engineering | V.S.B. Engineering College
+[Muhil Amuthan M](https://github.com/muhil-amuthan) · [Portfolio](https://muhil-dev.vercel.app/)  
+Electronics and Communication Engineering · V.S.B. Engineering College
+
+MIT license.
